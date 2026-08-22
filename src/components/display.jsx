@@ -27,7 +27,11 @@ function Display() {
         if (Number(min) > Number(max)) {
             setRandom(0)
             setRandomDisplay("Enter max number greater than min")
-        } else {
+        } else if (Number(min) === Number(max)) {
+            setRandom(0)
+             setRandomDisplay("Minimum and maximum values cannot be equal.")
+        }
+        else {
             const minNum = Number(min);
             const maxNum = Number(max);
             const randomNumber = Math.floor(Math.random() * (maxNum - minNum + 1)) + minNum;
