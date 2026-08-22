@@ -1,0 +1,158 @@
+* {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    box-sizing: border-box;
+}
+
+.random-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.random-display {
+    height: 200px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(18, 14, 32, 0.65);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+}
+
+.random-display h1 {
+    font-size: 5rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #ec4899 0%, #a855f7 50%, #3b82f6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 30px rgba(168, 85, 247, 0.4);
+    letter-spacing: -2px;
+}
+
+.random-display p {
+    background: linear-gradient(135deg, rgba(236, 72, 153, 0.15), rgba(168, 85, 247, 0.15));
+    color: #cbd5e1;
+    padding: 6px 16px;
+    border-radius: 50px;
+    border: 1px solid rgba(168, 85, 247, 0.3);
+    font-size: 0.85rem;
+}
+
+.random-heading h1{
+    text-align: center;
+}
+
+.random-selection {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.random-range {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+}
+
+.random-sep{
+   justify-self: end;
+   align-self: flex-end;
+}
+
+.random-min,
+.random-max {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    position: relative;
+}
+
+.random-min input,
+.random-max input {
+    height: 2.5rem;
+    width: 14rem;
+    padding: 0 2.2rem;
+    border-radius: 8px;
+    background-color: #0f172a;
+    color: #f8fafc;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    outline: none;
+    text-align: center;
+}
+
+.random-min input:focus,
+.random-max input:focus {
+    border-color: #a855f7;
+}
+
+.random-min h3,
+.random-max h3 {
+    text-align: center;
+    margin: 0;
+}
+
+.random-increment-button {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 6px;
+    pointer-events: none;
+}
+
+.random-increment-button button {
+    width: 1.8rem;
+    height: 1.8rem;
+    background: rgba(255, 255, 255, 0.08);
+    color: #e2e8f0;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    pointer-events: auto;
+}
+
+.random-button {
+    width: 100%;
+    padding: 16px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(135deg, #d946ef 0%, #a855f7 50%, #06b6d4 100%);
+    border: none;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px -5px rgba(168, 85, 247, 0.5),
+        0 4px 10px -2px rgba(6, 182, 212, 0.3);
+}
+
+.random-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px -5px rgba(168, 85, 247, 0.7),
+        0 6px 15px -2px rgba(6, 182, 212, 0.4);
+}
+
+.random-button:active {
+    transform: translateY(1px);
+    box-shadow: 0 4px 15px -3px rgba(168, 85, 247, 0.5);
+}
